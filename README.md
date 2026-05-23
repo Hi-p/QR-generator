@@ -1,6 +1,6 @@
 # QR 코드 생성기
 
-HTML, CSS, Vanilla JavaScript로 만든 브라우저 기반 QR 코드 생성기입니다. 별도 설치 없이 정적 파일로 실행할 수 있으며, 클립보드 복사나 QR 이미지 읽기 기능까지 안정적으로 사용하려면 로컬 서버 실행을 권장합니다.
+HTML, CSS, Vanilla JavaScript로 만든 브라우저 기반 QR 코드 생성기입니다. 별도 빌드 과정 없이 GitHub Pages 같은 정적 호스팅에 바로 배포할 수 있습니다.
 
 ## 주요 기능
 
@@ -19,23 +19,26 @@ HTML, CSS, Vanilla JavaScript로 만든 브라우저 기반 QR 코드 생성기�
 - QR 코드 이미지 업로드 후 내용 읽기
 - 다크모드
 
-## 실행 방법
+## 바로 사용하기
 
-### 1. 파일로 바로 실행
-
-브라우저에서 `index.html` 파일을 직접 열면 됩니다.
+GitHub Pages 배포를 켠 뒤 아래 주소로 접속하면 됩니다.
 
 ```text
-/Users/edward/Documents/QR-generator/index.html
+https://hi-p.github.io/QR-generator/
 ```
 
-이 방식으로도 기본 QR 생성, 색상 변경, 다운로드 기능은 사용할 수 있습니다.
+## 로컬에서 실행하기
 
-### 2. 로컬 서버로 실행 권장
+### 저장소 클론
 
-클립보드 복사, QR 이미지 스캔/읽기 같은 브라우저 권한 기능은 파일 직접 실행보다 로컬 서버에서 더 안정적으로 동작합니다.
+```bash
+git clone https://github.com/Hi-p/QR-generator.git
+cd QR-generator
+```
 
-프로젝트 폴더에서 아래 명령을 실행합니다.
+### 로컬 서버 실행 권장
+
+클립보드 복사, QR 이미지 스캔/읽기 같은 브라우저 권한 기능은 `index.html` 파일을 직접 여는 것보다 로컬 서버에서 더 안정적으로 동작합니다.
 
 ```bash
 python3 -m http.server 5173
@@ -44,7 +47,33 @@ python3 -m http.server 5173
 그 다음 브라우저에서 아래 주소로 접속합니다.
 
 ```text
-http://127.0.0.1:5173/index.html
+http://127.0.0.1:5173/
+```
+
+### 파일로 바로 실행
+
+브라우저에서 `index.html` 파일을 직접 열어도 기본 QR 생성, 색상 변경, SVG/PNG 다운로드 기능은 사용할 수 있습니다.
+
+## GitHub Pages 배포
+
+1. GitHub 저장소에서 `Settings`로 이동합니다.
+2. 왼쪽 메뉴에서 `Pages`를 선택합니다.
+3. `Build and deployment`의 `Source`를 `Deploy from a branch`로 선택합니다.
+4. `Branch`를 `main`, 폴더를 `/ (root)`로 선택하고 저장합니다.
+5. 잠시 후 아래 주소로 접속합니다.
+
+```text
+https://hi-p.github.io/QR-generator/
+```
+
+## 배포 후 업데이트
+
+코드를 수정한 뒤 아래 명령으로 GitHub에 올리면 GitHub Pages가 자동으로 다시 배포합니다.
+
+```bash
+git add .
+git commit -m "Update QR generator"
+git push
 ```
 
 ## 사용 방법
