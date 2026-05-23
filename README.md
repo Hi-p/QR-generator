@@ -21,8 +21,6 @@ HTML, CSS, Vanilla JavaScript로 만든 브라우저 기반 QR 코드 생성기�
 
 ## 바로 사용하기
 
-GitHub Pages 배포를 켠 뒤 아래 주소로 접속하면 됩니다.
-
 ```text
 https://hi-p.github.io/QR-generator/
 ```
