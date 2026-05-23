@@ -1,6 +1,6 @@
 # QR 코드 생성기
 
-HTML, CSS, Vanilla JavaScript로 만든 브라우저 기반 QR 코드 생성기입니다. 별도 빌드 과정 없이 GitHub Pages 같은 정적 호스팅에 바로 배포할 수 있습니다.
+HTML, CSS, Vanilla JavaScript로 만든 브라우저 기반 QR 코드 생성기입니다.
 
 ## 주요 기능
 
